@@ -1,7 +1,7 @@
 /*
  * Profile Gallery Card for Home Assistant
  * Profiles, contacts and calendar events with pictures – as list, grid or one card to browse.
- * https://github.com/Schimmelreiter/profile-gallery-card · GPL-3.0
+ * https://github.com/Schimmelreiter-HA/ha-profile-gallery-card · GPL-3.0
  */
 const PGC_VERSION = '0.4.9';
 const FAV_KEY = 'profile-gallery-card';  // favourites per Home Assistant user (frontend user data)
@@ -830,7 +830,7 @@ if (!window.customCards.some((c) => c.type === 'profile-gallery-card')) {
   window.customCards.push({
     type: 'profile-gallery-card', name: 'Profile Gallery Card', preview: true,
     description: 'Profiles, contacts and calendar events with pictures – as list, grid or one card to browse.',
-    documentationURL: 'https://github.com/Schimmelreiter/profile-gallery-card',
+    documentationURL: 'https://github.com/Schimmelreiter-HA/ha-profile-gallery-card',
   });
 }
 console.info(`%c PROFILE-GALLERY-CARD %c ${PGC_VERSION} `, 'background:#5b3fa8;color:#fff;border-radius:3px 0 0 3px', 'background:#eee;color:#333;border-radius:0 3px 3px 0');
