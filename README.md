@@ -12,7 +12,7 @@ Die Karte hängt von keiner Integration ab: Sie liest eine Liste aus einem Attri
 
 ### Installation
 
-**HACS:** ⋮ → *Benutzerdefinierte Repositories* → `https://github.com/Schimmelreiter/profile-gallery-card`, Typ *Dashboard*. Installieren, dann den Browser neu laden.
+**HACS:** ⋮ → *Benutzerdefinierte Repositories* → `https://github.com/Schimmelreiter-HA/ha-profile-gallery-card`, Typ *Dashboard*. Installieren, dann den Browser neu laden.
 
 **Von Hand:** `profile-gallery-card.js` nach `<config>/www/` kopieren und unter *Einstellungen → Dashboards → ⋮ → Ressourcen* die Ressource `/local/profile-gallery-card.js` (Typ *JavaScript-Modul*) hinzufügen.
 
@@ -98,7 +98,7 @@ The card does not depend on one integration: it reads a list from an entity attr
 
 ### Installation
 
-**HACS:** ⋮ → *Custom repositories* → `https://github.com/Schimmelreiter/profile-gallery-card`, type *Dashboard*. Install, then reload the browser.
+**HACS:** ⋮ → *Custom repositories* → `https://github.com/Schimmelreiter-HA/ha-profile-gallery-card`, type *Dashboard*. Install, then reload the browser.
 
 **Manually:** copy `profile-gallery-card.js` to `<config>/www/` and add the resource `/local/profile-gallery-card.js` (type *JavaScript module*) under *Settings → Dashboards → ⋮ → Resources*.
 
